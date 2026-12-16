@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "ko"
+  },
+  "extensionName": {
+    "message": "DopaTube – 유튜브 재생 속도(배속) 원클릭 전환"
+  },
+  "extensionDescription": {
+    "message": "YouTube 상단 버튼으로 자주 쓰는 재생 속도를 한 번에 전환하세요. 원하는 배속 순환 목록과 로고 클릭 동작을 설정할 수 있습니다."
+  },
+  "intro": {
+    "message": "클릭 한 번으로 YouTube 재생 속도를 전환하세요."
+  },
+  "usageTitle": {
+    "message": "사용 방법"
+  },
+  "usageHelp": {
+    "message": "YouTube 로고와 검색창 사이에 있는 숫자 버튼을 클릭하세요."
+  },
+  "loadingCycle": {
+    "message": "설정을 불러오는 중…"
+  },
+  "speedPersistence": {
+    "message": "표시된 숫자가 현재 재생 속도입니다. 다른 영상으로 이동해도 유지되며, 페이지를 새로고침하면 1.0배속으로 초기화됩니다."
+  },
+  "settingsHelp": {
+    "message": "설정에서 0.05배속 단위로 2~5개의 속도를 지정할 수 있습니다. DopaTube(“ド”) 로고 클릭 시 다음 속도로 전환, 1.0배속으로 복귀, 동작 안 함 중 선택할 수 있습니다."
+  },
+  "nativeHelp": {
+    "message": "YouTube 기본 재생 속도 설정도 함께 사용할 수 있으며, 변경한 속도가 버튼에 바로 반영됩니다."
+  },
+  "openSettings": {
+    "message": "설정 열기"
+  },
+  "openYouTube": {
+    "message": "YouTube 열기"
+  },
+  "privacySummary": {
+    "message": "개인정보나 시청 기록을 수집하거나 외부 서버로 전송하지 않습니다."
+  },
+  "unofficial": {
+    "message": "YouTube 또는 Google의 공식 제품이 아닙니다."
+  },
+  "versionLabel": {
+    "message": "버전"
+  },
+  "optionsTitle": {
+    "message": "설정 — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "설정"
+  },
+  "speedsTitle": {
+    "message": "재생 속도 순환 목록"
+  },
+  "speedsHelp": {
+    "message": "0.25~4.0배속 범위에서 0.05배속 단위로 2~5개의 속도를 설정할 수 있습니다. 위에서 아래 순서대로 순환하며, 마지막 다음에는 첫 번째 속도로 돌아갑니다."
+  },
+  "addSpeed": {
+    "message": "속도 추가"
+  },
+  "logoTitle": {
+    "message": "“ド” 로고 클릭 시 동작"
+  },
+  "actionCycle": {
+    "message": "다음 속도로 전환(기본값)"
+  },
+  "actionReset": {
+    "message": "1.0배속으로 복귀"
+  },
+  "actionNone": {
+    "message": "동작 안 함"
+  },
+  "numberHelp": {
+    "message": "숫자 영역을 클릭하면 설정과 무관하게 항상 다음 속도로 전환됩니다."
+  },
+  "save": {
+    "message": "저장"
+  },
+  "restoreDefaults": {
+    "message": "기본값 복원"
+  },
+  "loadingSettings": {
+    "message": "설정을 불러오는 중…"
+  },
+  "settingsFooter": {
+    "message": "설정은 이 기기에 저장되며 열려 있는 YouTube 탭에도 바로 적용됩니다. 저장해도 현재 재생 중인 영상의 속도는 바뀌지 않습니다."
+  },
+  "errorSpeedCount": {
+    "message": "재생 속도는 2~5개 사이로 설정해 주세요."
+  },
+  "errorSpeedRange": {
+    "message": "재생 속도는 0.25~4.0배속 범위로 입력해 주세요."
+  },
+  "errorSpeedStep": {
+    "message": "재생 속도는 0.05배속 단위로 입력해 주세요."
+  },
+  "errorSpeedDuplicate": {
+    "message": "같은 재생 속도는 중복 등록할 수 없습니다."
+  },
+  "errorLogoAction": {
+    "message": "“ド” 로고 동작을 선택해 주세요."
+  },
+  "errorOpenSettings": {
+    "message": "설정 페이지를 열지 못했습니다. 팝업을 닫고 다시 열어 주세요."
+  },
+  "errorLoadCycle": {
+    "message": "설정을 불러오지 못했습니다."
+  },
+  "speedEntry": {
+    "message": "속도 $1"
+  },
+  "removeSpeedLabel": {
+    "message": "속도 $1 삭제"
+  },
+  "cyclePreview": {
+    "message": "순환: $1 배속"
+  },
+  "unsavedChanges": {
+    "message": "저장되지 않은 변경 사항이 있습니다."
+  },
+  "speedUnit": {
+    "message": "배속"
+  },
+  "remove": {
+    "message": "삭제"
+  },
+  "defaultsSaved": {
+    "message": "기본값으로 복원하여 저장했습니다."
+  },
+  "settingsSaved": {
+    "message": "저장했습니다. 열려 있는 YouTube 탭에도 적용됩니다."
+  },
+  "errorSaveSettings": {
+    "message": "설정을 저장하지 못했습니다. 다시 시도해 주세요."
+  },
+  "errorLoadSettings": {
+    "message": "설정을 불러오지 못했습니다. 페이지를 새로고침해 주세요."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: 재생 속도 $1× (클릭 시 $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: 클릭하여 $1×로 전환"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: 클릭하여 1.0×로 복귀"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: 클릭 동작 없음"
+  }
+}

@@ -1,4 +1,7 @@
 {
+  "htmlLang": {
+    "message": "ja"
+  },
   "extensionName": {
     "message": "DopaTube – YouTubeの再生速度をワンクリックで切替"
   },

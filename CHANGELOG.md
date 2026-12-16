@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add 10 Tier 1 locales (`es`, `pt_BR`, `de`, `fr`, `ko`, `zh_TW`, `zh_CN`, `ru`, `id`, `vi`), generalize `localize.js`, and provide localized Chrome Web Store descriptions.
+
 ## 1.2.1
 
 - Clarify the localized extension name and short description for the Chrome Web Store.

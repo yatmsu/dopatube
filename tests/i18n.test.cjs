@@ -3,18 +3,36 @@ const { readFileSync } = require("node:fs");
 const { resolve } = require("node:path");
 const { test } = require("node:test");
 const vm = require("node:vm");
-const { createI18n } = require("./i18n-helper.cjs");
+const { createI18n, resolveLocale, supportedLocales } = require("./i18n-helper.cjs");
 const source = (file) => readFileSync(resolve(__dirname, "..", file), "utf8");
-const catalogs = Object.fromEntries(["en", "ja"].map((locale) => [locale, JSON.parse(source(`_locales/${locale}/messages.json`))]));
+const catalogs = Object.fromEntries(supportedLocales.map((locale) => [locale, JSON.parse(source(`_locales/${locale}/messages.json`))]));
 
-test("all message references exist in both catalogs with matching substitutions", () => {
-  assert.deepEqual(Object.keys(catalogs.ja).sort(), Object.keys(catalogs.en).sort());
-  for (const [key, { message }] of Object.entries(catalogs.en)) {
-    assert.ok(message.trim(), key);
-    assert.ok(catalogs.ja[key].message.trim(), key);
-    assert.deepEqual(catalogs.ja[key].message.match(/\$\d/g), message.match(/\$\d/g), key);
+const cwsSupportedLocales = new Set([
+  "ar", "am", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "en_GB", "en_US",
+  "es", "es_419", "et", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu",
+  "id", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "nl", "no", "pl",
+  "pt_BR", "pt_PT", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "ta", "te", "th",
+  "tr", "uk", "vi", "zh_CN", "zh_TW"
+]);
+const tier1Locales = ["en", "ja", "es", "pt_BR", "de", "fr", "ko", "zh_TW", "zh_CN", "ru", "id", "vi"];
+
+test("all message references exist in every catalog with matching substitutions and valid CWS limits", () => {
+  for (const locale of tier1Locales) assert.ok(supportedLocales.includes(locale), `missing Tier 1 locale: ${locale}`);
+  const expectedKeys = Object.keys(catalogs.en).sort();
+  for (const locale of supportedLocales) {
+    assert.ok(cwsSupportedLocales.has(locale), `unsupported CWS locale: ${locale}`);
+    const catalog = catalogs[locale];
+    assert.deepEqual(Object.keys(catalog).sort(), expectedKeys, locale);
+    assert.equal(catalog.htmlLang.message, locale.replaceAll("_", "-"), locale);
+    assert.ok(catalog.extensionName.message.length <= 75, `${locale}: extensionName exceeds 75 chars`);
+    assert.ok(catalog.extensionDescription.message.length <= 132, `${locale}: extensionDescription exceeds 132 chars`);
+    for (const [key, { message }] of Object.entries(catalogs.en)) {
+      assert.ok(message.trim(), `en:${key}`);
+      assert.ok(catalog[key].message.trim(), `${locale}:${key}`);
+      assert.deepEqual(catalog[key].message.match(/\$\d/g), message.match(/\$\d/g), `${locale}:${key}`);
+    }
   }
-  for (const file of ["popup.html", "options.html", "settings.js", "popup.js", "options.js", "content.js"]) {
+  for (const file of ["popup.html", "options.html", "localize.js", "settings.js", "popup.js", "options.js", "content.js"]) {
     for (const match of source(file).matchAll(/(?:data-i18n="|getMessage\(")([\w]+)"/g)) {
       assert.ok(catalogs.en[match[1]], `${file}: ${match[1]}`);
     }
@@ -24,15 +42,21 @@ test("all message references exist in both catalogs with matching substitutions"
   for (const match of JSON.stringify(manifest).matchAll(/__MSG_(\w+)__/g)) assert.ok(catalogs.en[match[1]]);
 });
 
-for (const locale of ["ja-JP", "en-US", "fr"]) {
+const testLocales = [
+  "ja-JP", "en-US", "es-419", "pt-BR", "de-DE", "fr-CA", "ko-KR", "zh-TW",
+  "zh-CN", "ru-RU", "id-ID", "vi-VN", "pl", "pt-PT"
+];
+
+for (const locale of testLocales) {
   test(`localizes popup and options text in ${locale} without removing controls`, () => {
     const i18n = createI18n(locale);
+    const expectedLang = resolveLocale(locale).replaceAll("_", "-");
     for (const file of ["popup.html", "options.html"]) {
       const html = source(file);
       const elements = Array.from(html.matchAll(/data-i18n="(\w+)"/g), ([, key]) => ({ dataset: { i18n: key }, textContent: "" }));
       const document = { documentElement: {}, querySelectorAll: () => elements };
       vm.runInNewContext(source("localize.js"), { document, chrome: { i18n } });
-      assert.equal(document.documentElement.lang, locale.startsWith("ja") ? "ja" : "en");
+      assert.equal(document.documentElement.lang, expectedLang);
       elements.forEach((element) => assert.equal(element.textContent, i18n.getMessage(element.dataset.i18n)));
       assert.ok(html.indexOf('src="localize.js"') < html.indexOf('src="settings.js"'));
       assert.doesNotMatch(html, /<[^>]+data-i18n="[^>]+>\s*<(?:input|button)/);

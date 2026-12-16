@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "ru"
+  },
+  "extensionName": {
+    "message": "DopaTube – Скорость воспроизведения YouTube в один клик"
+  },
+  "extensionDescription": {
+    "message": "Переключайте любимую скорость воспроизведения кнопкой в шапке YouTube. Настройте свой цикл скоростей и действие логотипа."
+  },
+  "intro": {
+    "message": "Меняйте скорость воспроизведения на YouTube в один клик."
+  },
+  "usageTitle": {
+    "message": "Как пользоваться"
+  },
+  "usageHelp": {
+    "message": "Нажмите на кнопку с числом между логотипом YouTube и строкой поиска."
+  },
+  "loadingCycle": {
+    "message": "Загрузка настроек…"
+  },
+  "speedPersistence": {
+    "message": "Число показывает текущую скорость. Она сохраняется при переключении видео на странице и сбрасывается до 1.0× после перезагрузки."
+  },
+  "settingsHelp": {
+    "message": "В настройках можно задать от 2 до 5 скоростей с шагом 0.05×. Нажатие на логотип DopaTube («ド») может переключать на следующую скорость, сбрасывать до 1.0× или ничего не делать."
+  },
+  "nativeHelp": {
+    "message": "Встроенное управление скоростью YouTube также работает. Кнопка отображает выбранную скорость."
+  },
+  "openSettings": {
+    "message": "Открыть настройки"
+  },
+  "openYouTube": {
+    "message": "Открыть YouTube"
+  },
+  "privacySummary": {
+    "message": "Личные данные и история просмотров не собираются и не отправляются на внешние серверы."
+  },
+  "unofficial": {
+    "message": "Не является официальным продуктом YouTube или Google."
+  },
+  "versionLabel": {
+    "message": "Версия"
+  },
+  "optionsTitle": {
+    "message": "Настройки — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "speedsTitle": {
+    "message": "Цикл скоростей воспроизведения"
+  },
+  "speedsHelp": {
+    "message": "Выберите от 2 до 5 скоростей от 0.25× до 4.0× с шагом 0.05×. Скорости переключаются сверху вниз, а затем возвращаются к первой."
+  },
+  "addSpeed": {
+    "message": "Добавить скорость"
+  },
+  "logoTitle": {
+    "message": "При нажатии на логотип «ド»"
+  },
+  "actionCycle": {
+    "message": "Следующая скорость (по умолчанию)"
+  },
+  "actionReset": {
+    "message": "Сбросить до 1.0×"
+  },
+  "actionNone": {
+    "message": "Ничего не делать"
+  },
+  "numberHelp": {
+    "message": "Нажатие на число всегда переключает на следующую скорость."
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "restoreDefaults": {
+    "message": "Сбросить настройки"
+  },
+  "loadingSettings": {
+    "message": "Загрузка настроек…"
+  },
+  "settingsFooter": {
+    "message": "Настройки сохраняются на этом устройстве и применяются ко всем открытым вкладкам YouTube. Сохранение не меняет текущую скорость воспроизведения."
+  },
+  "errorSpeedCount": {
+    "message": "Выберите от 2 до 5 значений скорости воспроизведения."
+  },
+  "errorSpeedRange": {
+    "message": "Введите скорость воспроизведения от 0.25× до 4.0×."
+  },
+  "errorSpeedStep": {
+    "message": "Введите скорость воспроизведения с шагом 0.05×."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Все значения скорости должны быть уникальными."
+  },
+  "errorLogoAction": {
+    "message": "Выберите действие для логотипа «ド»."
+  },
+  "errorOpenSettings": {
+    "message": "Не удалось открыть настройки. Закройте и снова откройте окно расширения."
+  },
+  "errorLoadCycle": {
+    "message": "Не удалось загрузить настройки."
+  },
+  "speedEntry": {
+    "message": "Скорость $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Удалить скорость $1"
+  },
+  "cyclePreview": {
+    "message": "Цикл: $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Есть несохранённые изменения."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Удалить"
+  },
+  "defaultsSaved": {
+    "message": "Настройки по умолчанию восстановлены и сохранены."
+  },
+  "settingsSaved": {
+    "message": "Сохранено. Настройки также применены к открытым вкладкам YouTube."
+  },
+  "errorSaveSettings": {
+    "message": "Не удалось сохранить настройки. Попробуйте ещё раз."
+  },
+  "errorLoadSettings": {
+    "message": "Не удалось загрузить настройки. Перезагрузите эту страницу."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: скорость $1× (нажмите для $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: нажмите для $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: нажмите для сброса до 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: без действия при нажатии"
+  }
+}

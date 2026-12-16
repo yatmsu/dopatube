@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "zh-TW"
+  },
+  "extensionName": {
+    "message": "DopaTube – 一鍵切換 YouTube 播放速度（倍速）"
+  },
+  "extensionDescription": {
+    "message": "透過 YouTube 頂部按鈕一鍵切換常用播放速度。可自訂倍速循環與標誌點擊動作。"
+  },
+  "intro": {
+    "message": "一鍵切換 YouTube 播放速度。"
+  },
+  "usageTitle": {
+    "message": "使用方式"
+  },
+  "usageHelp": {
+    "message": "點擊 YouTube 標誌與搜尋框之間的數字按鈕。"
+  },
+  "loadingCycle": {
+    "message": "正在載入設定…"
+  },
+  "speedPersistence": {
+    "message": "顯示的數字即為目前播放速度。在同一個分頁切換影片時會維持該速度，重新整理頁面後會重設為 1.0×。"
+  },
+  "settingsHelp": {
+    "message": "可在設定中選擇 2–5 個速度，以 0.05× 為單位調整。點擊 DopaTube（「ド」）標誌可設為切換至下一個速度、重設為 1.0× 或不執行任何動作。"
+  },
+  "nativeHelp": {
+    "message": "YouTube 內建的速度控制也能正常使用，按鈕會同步顯示你選擇的速度。"
+  },
+  "openSettings": {
+    "message": "開啟設定"
+  },
+  "openYouTube": {
+    "message": "開啟 YouTube"
+  },
+  "privacySummary": {
+    "message": "不會收集或向外部伺服器傳送個人資料與觀看紀錄。"
+  },
+  "unofficial": {
+    "message": "非 YouTube 或 Google 官方產品。"
+  },
+  "versionLabel": {
+    "message": "版本"
+  },
+  "optionsTitle": {
+    "message": "設定 — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "speedsTitle": {
+    "message": "播放速度循環"
+  },
+  "speedsHelp": {
+    "message": "可設定 2–5 個速度，範圍為 0.25× 至 4.0×（以 0.05× 為單位）。速度會由上至下依序切換，最後回到第一個速度。"
+  },
+  "addSpeed": {
+    "message": "新增速度"
+  },
+  "logoTitle": {
+    "message": "點擊「ド」標誌時"
+  },
+  "actionCycle": {
+    "message": "切換至下一個速度（預設）"
+  },
+  "actionReset": {
+    "message": "重設為 1.0×"
+  },
+  "actionNone": {
+    "message": "不執行任何動作"
+  },
+  "numberHelp": {
+    "message": "無論此處如何設定，點擊數字部分一律會切換至下一個速度。"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "restoreDefaults": {
+    "message": "恢復預設值"
+  },
+  "loadingSettings": {
+    "message": "正在載入設定…"
+  },
+  "settingsFooter": {
+    "message": "偏好設定僅儲存在此裝置上，並會套用到已開啟的 YouTube 分頁。儲存設定不會改變目前的播放速度。"
+  },
+  "errorSpeedCount": {
+    "message": "請選擇 2 到 5 個播放速度。"
+  },
+  "errorSpeedRange": {
+    "message": "請輸入 0.25× 至 4.0× 之間的播放速度。"
+  },
+  "errorSpeedStep": {
+    "message": "請以 0.05× 為單位輸入播放速度。"
+  },
+  "errorSpeedDuplicate": {
+    "message": "每個播放速度不可重複。"
+  },
+  "errorLogoAction": {
+    "message": "請為「ド」標誌選擇一個動作。"
+  },
+  "errorOpenSettings": {
+    "message": "無法開啟設定頁面，請關閉並重新開啟彈出視窗。"
+  },
+  "errorLoadCycle": {
+    "message": "無法載入設定。"
+  },
+  "speedEntry": {
+    "message": "速度 $1"
+  },
+  "removeSpeedLabel": {
+    "message": "移除速度 $1"
+  },
+  "cyclePreview": {
+    "message": "循環：$1 ×"
+  },
+  "unsavedChanges": {
+    "message": "你有尚未儲存的變更。"
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "defaultsSaved": {
+    "message": "已恢復預設值並儲存。"
+  },
+  "settingsSaved": {
+    "message": "已儲存。變更也會套用到已開啟的 YouTube 分頁。"
+  },
+  "errorSaveSettings": {
+    "message": "無法儲存設定，請再試一次。"
+  },
+  "errorLoadSettings": {
+    "message": "無法載入設定，請重新整理此頁面。"
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube：播放速度 $1×（點擊切換為 $2×）"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube：點擊切換為 $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube：點擊重設為 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube：無點擊動作"
+  }
+}

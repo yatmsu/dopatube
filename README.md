@@ -6,7 +6,7 @@ A Chrome extension that lets you change YouTube playback speed with a single cli
 
 ## Features
 
-- Supports Japanese and English, following Chrome’s display language (English fallback).
+- Supports 12 languages (English, Japanese, Spanish, Portuguese (Brazil), German, French, Korean, Traditional Chinese, Simplified Chinese, Russian, Indonesian, and Vietnamese), following Chrome’s display language (English fallback).
 - Adds a playback speed button between the YouTube logo and the search box.
 - Cycles through **1.0× → 1.5× → 2.0× → 1.0×** by default.
 - Supports 2–5 custom speeds from 0.25× to 4.0× in 0.05× increments, in your chosen order.
@@ -78,17 +78,17 @@ Close and reopen the popup to see changes to it.
 
 ### Tests
 
-Run `npm ci --ignore-scripts`, then `npm test` to check settings validation, speed cycling, content script behavior, Japanese/English localization, and release packaging and publication safeguards. The extension-only tests can also run without npm dependencies using `node --test tests/*.test.cjs`.
+Run `npm ci --ignore-scripts`, then `npm test` to check settings validation, speed cycling, content script behavior, localization across all supported locales, and release packaging and publication safeguards. The extension-only tests can also run without npm dependencies using `node --test tests/*.test.cjs`.
 
 These tests use simulated browser and Chrome APIs. Check the actual popup, settings page, header layout, video speed, and YouTube speed menu in Chrome separately; the automated tests do not verify the live YouTube interface or visual layout.
 
 ### Localization
 
-User-facing text is stored in `_locales/en/messages.json` and `_locales/ja/messages.json` and resolved with `chrome.i18n`. English is the default locale.
+User-facing text is stored in `_locales/*/messages.json` (currently `en`, `ja`, `es`, `pt_BR`, `de`, `fr`, `ko`, `zh_TW`, `zh_CN`, `ru`, `id`, and `vi`) and resolved with `chrome.i18n`. English (`en`) is the default fallback locale.
 
-To add a language, translate the English catalog into a new supported locale directory and keep message keys and numbered substitutions consistent. Also update the language selection in `localize.js`, which currently sets the document language to Japanese or English, and extend the locale handling and checks in `tests/i18n-helper.cjs` and `tests/i18n.test.cjs`.
+To add a language, translate `_locales/en/messages.json` into a new Chrome Web Store–supported locale directory under `_locales/`, set `htmlLang` to the matching BCP 47 language tag (which `localize.js` reads for `document.documentElement.lang`), and keep message keys, numbered substitutions, and store character limits (`extensionName` ≤ 75, `extensionDescription` ≤ 132) consistent. The localization tests in `tests/i18n-helper.cjs`, `tests/i18n.test.cjs`, and `tests/settings.test.cjs` discover `_locales/` dynamically; add a regional variant of the new locale to `testLocales` in `tests/i18n.test.cjs` to verify runtime resolution.
 
-Chrome Web Store descriptions and screenshots are managed separately in the developer dashboard. Updating the extension's translation files does not update the detailed store descriptions or screenshots. Copy-ready Japanese and English detailed descriptions are available in [Store listing copy](docs/store-listing.md); copy only the contents of the matching text block.
+Chrome Web Store descriptions and screenshots are managed separately in the developer dashboard. Updating the extension's translation files does not update the detailed store descriptions or screenshots. Copy-ready detailed descriptions for all 12 supported languages are available in [Store listing copy](docs/store-listing.md); copy only the contents of the matching text block.
 
 ### Releases
 

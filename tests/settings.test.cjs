@@ -3,7 +3,7 @@ const { readFileSync } = require("node:fs");
 const { resolve } = require("node:path");
 const { test } = require("node:test");
 const vm = require("node:vm");
-const { createI18n } = require("./i18n-helper.cjs");
+const { createI18n, supportedLocales } = require("./i18n-helper.cjs");
 const root = resolve(__dirname, "..");
 const source = (name) => readFileSync(resolve(root, name), "utf8");
 
@@ -370,7 +370,7 @@ test("page adapter updates the correct native player and rejects untrusted paylo
   assert.equal(send(1), undefined);
 });
 
-for (const locale of ["en", "ja"]) {
+for (const locale of supportedLocales) {
   test(`localizes header tooltips and logo actions in ${locale}`, async () => {
     const i18n = createI18n(locale);
     const app = await loadContent(valid([1, 1.25]), false, locale);

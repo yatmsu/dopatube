@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "pt-BR"
+  },
+  "extensionName": {
+    "message": "DopaTube – Velocidade de reprodução no YouTube em um clique"
+  },
+  "extensionDescription": {
+    "message": "Alterne suas velocidades favoritas no YouTube por um botão no cabeçalho. Personalize o ciclo de velocidades e a ação do logo."
+  },
+  "intro": {
+    "message": "Altere a velocidade de reprodução do YouTube com um clique."
+  },
+  "usageTitle": {
+    "message": "Como usar"
+  },
+  "usageHelp": {
+    "message": "Clique no botão numérico entre o logotipo do YouTube e a barra de pesquisa."
+  },
+  "loadingCycle": {
+    "message": "Carregando configurações…"
+  },
+  "speedPersistence": {
+    "message": "O número mostra a velocidade de reprodução. Ela é mantida ao trocar de vídeo e volta para 1.0× ao recarregar a página."
+  },
+  "settingsHelp": {
+    "message": "Nas configurações, escolha de 2 a 5 velocidades em incrementos de 0.05×. Clicar no logo DopaTube (“ド”) pode avançar para a próxima velocidade, redefinir para 1.0× ou não fazer nada."
+  },
+  "nativeHelp": {
+    "message": "Os controles de velocidade nativos do YouTube também funcionam. O botão acompanha a velocidade escolhida."
+  },
+  "openSettings": {
+    "message": "Abrir configurações"
+  },
+  "openYouTube": {
+    "message": "Abrir YouTube"
+  },
+  "privacySummary": {
+    "message": "Nenhuma informação pessoal ou histórico de visualização é coletado ou enviado a servidores externos."
+  },
+  "unofficial": {
+    "message": "Não é um produto oficial do YouTube ou do Google."
+  },
+  "versionLabel": {
+    "message": "Versão"
+  },
+  "optionsTitle": {
+    "message": "Configurações — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Configurações"
+  },
+  "speedsTitle": {
+    "message": "Ciclo de velocidades"
+  },
+  "speedsHelp": {
+    "message": "Escolha de 2 a 5 velocidades de 0.25× a 4.0× em incrementos de 0.05×. As velocidades avançam de cima para baixo e voltam à primeira."
+  },
+  "addSpeed": {
+    "message": "Adicionar velocidade"
+  },
+  "logoTitle": {
+    "message": "Ao clicar no logo “ド”"
+  },
+  "actionCycle": {
+    "message": "Próxima velocidade (padrão)"
+  },
+  "actionReset": {
+    "message": "Redefinir para 1.0×"
+  },
+  "actionNone": {
+    "message": "Não fazer nada"
+  },
+  "numberHelp": {
+    "message": "Clicar no número sempre avança para a próxima velocidade."
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "restoreDefaults": {
+    "message": "Restaurar padrões"
+  },
+  "loadingSettings": {
+    "message": "Carregando configurações…"
+  },
+  "settingsFooter": {
+    "message": "As preferências são salvas neste dispositivo e aplicadas às guias abertas do YouTube. Salvar não altera a velocidade de reprodução atual."
+  },
+  "errorSpeedCount": {
+    "message": "Escolha entre 2 e 5 velocidades de reprodução."
+  },
+  "errorSpeedRange": {
+    "message": "Informe velocidades de reprodução de 0.25× a 4.0×."
+  },
+  "errorSpeedStep": {
+    "message": "Informe velocidades de reprodução em incrementos de 0.05×."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Cada velocidade de reprodução deve ser única."
+  },
+  "errorLogoAction": {
+    "message": "Escolha uma ação para o logo “ド”."
+  },
+  "errorOpenSettings": {
+    "message": "Não foi possível abrir as configurações. Feche e reabra o pop-up."
+  },
+  "errorLoadCycle": {
+    "message": "Não foi possível carregar as configurações."
+  },
+  "speedEntry": {
+    "message": "Velocidade $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Remover velocidade $1"
+  },
+  "cyclePreview": {
+    "message": "Ciclo: $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Você tem alterações não salvas."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Remover"
+  },
+  "defaultsSaved": {
+    "message": "Padrões restaurados e salvos."
+  },
+  "settingsSaved": {
+    "message": "Salvo. As preferências também se aplicam às guias abertas do YouTube."
+  },
+  "errorSaveSettings": {
+    "message": "Não foi possível salvar as configurações. Tente novamente."
+  },
+  "errorLoadSettings": {
+    "message": "Não foi possível carregar as configurações. Recarregue esta página."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: Velocidade de reprodução $1× (clique para $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: Clique para $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: Clique para redefinir para 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: Sem ação ao clicar"
+  }
+}

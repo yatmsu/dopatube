@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "vi"
+  },
+  "extensionName": {
+    "message": "DopaTube – Đổi tốc độ phát YouTube chỉ với một cú nhấp"
+  },
+  "extensionDescription": {
+    "message": "Chuyển nhanh các mức tốc độ phát YouTube yêu thích từ nút trên thanh đầu trang. Tùy chỉnh vòng tốc độ và thao tác logo."
+  },
+  "intro": {
+    "message": "Thay đổi tốc độ phát YouTube chỉ với một cú nhấp."
+  },
+  "usageTitle": {
+    "message": "Cách sử dụng"
+  },
+  "usageHelp": {
+    "message": "Nhấp vào nút hiển thị số nằm giữa logo YouTube và ô tìm kiếm."
+  },
+  "loadingCycle": {
+    "message": "Đang tải cài đặt…"
+  },
+  "speedPersistence": {
+    "message": "Con số hiển thị là tốc độ phát hiện tại. Tốc độ được giữ nguyên khi chuyển video và trở về 1.0× khi tải lại trang."
+  },
+  "settingsHelp": {
+    "message": "Trong phần cài đặt, chọn từ 2–5 mức tốc độ theo bước 0.05×. Khi nhấp vào logo DopaTube (“ド”), bạn có thể chọn chuyển sang tốc độ tiếp theo, đặt lại về 1.0× hoặc không làm gì."
+  },
+  "nativeHelp": {
+    "message": "Trình điều khiển tốc độ mặc định của YouTube vẫn hoạt động bình thường. Nút sẽ cập nhật theo tốc độ bạn chọn."
+  },
+  "openSettings": {
+    "message": "Mở cài đặt"
+  },
+  "openYouTube": {
+    "message": "Mở YouTube"
+  },
+  "privacySummary": {
+    "message": "Không thu thập hay gửi thông tin cá nhân và lịch sử xem tới máy chủ bên ngoài."
+  },
+  "unofficial": {
+    "message": "Không phải sản phẩm chính thức của YouTube hay Google."
+  },
+  "versionLabel": {
+    "message": "Phiên bản"
+  },
+  "optionsTitle": {
+    "message": "Cài đặt — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Cài đặt"
+  },
+  "speedsTitle": {
+    "message": "Vòng lặp tốc độ phát"
+  },
+  "speedsHelp": {
+    "message": "Chọn 2–5 mức tốc độ từ 0.25× đến 4.0× theo bước 0.05×. Tốc độ chuyển từ trên xuống dưới rồi quay lại mục đầu tiên."
+  },
+  "addSpeed": {
+    "message": "Thêm tốc độ"
+  },
+  "logoTitle": {
+    "message": "Khi nhấp vào logo “ド”"
+  },
+  "actionCycle": {
+    "message": "Tốc độ tiếp theo (mặc định)"
+  },
+  "actionReset": {
+    "message": "Đặt lại về 1.0×"
+  },
+  "actionNone": {
+    "message": "Không làm gì"
+  },
+  "numberHelp": {
+    "message": "Nhấp vào phần số luôn chuyển sang tốc độ tiếp theo."
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "restoreDefaults": {
+    "message": "Khôi phục mặc định"
+  },
+  "loadingSettings": {
+    "message": "Đang tải cài đặt…"
+  },
+  "settingsFooter": {
+    "message": "Tùy chọn được lưu trên thiết bị này và áp dụng cho các tab YouTube đang mở. Việc lưu không làm thay đổi tốc độ phát hiện tại."
+  },
+  "errorSpeedCount": {
+    "message": "Hãy chọn từ 2 đến 5 mức tốc độ phát."
+  },
+  "errorSpeedRange": {
+    "message": "Hãy nhập tốc độ phát trong khoảng từ 0.25× đến 4.0×."
+  },
+  "errorSpeedStep": {
+    "message": "Hãy nhập tốc độ phát theo bước 0.05×."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Mỗi mức tốc độ phát phải là duy nhất."
+  },
+  "errorLogoAction": {
+    "message": "Hãy chọn một thao tác cho logo “ド”."
+  },
+  "errorOpenSettings": {
+    "message": "Không thể mở trang cài đặt. Hãy đóng và mở lại cửa sổ bật lên."
+  },
+  "errorLoadCycle": {
+    "message": "Không thể tải cài đặt."
+  },
+  "speedEntry": {
+    "message": "Tốc độ $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Xóa tốc độ $1"
+  },
+  "cyclePreview": {
+    "message": "Vòng lặp: $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Bạn có thay đổi chưa được lưu."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "defaultsSaved": {
+    "message": "Đã khôi phục và lưu cài đặt mặc định."
+  },
+  "settingsSaved": {
+    "message": "Đã lưu. Các tùy chọn cũng được áp dụng cho tab YouTube đang mở."
+  },
+  "errorSaveSettings": {
+    "message": "Không thể lưu cài đặt. Vui lòng thử lại."
+  },
+  "errorLoadSettings": {
+    "message": "Không thể tải cài đặt. Vui lòng tải lại trang này."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: Tốc độ phát $1× (nhấp để chuyển $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: Nhấp để chuyển $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: Nhấp để đặt lại về 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: Không có thao tác nhấp"
+  }
+}

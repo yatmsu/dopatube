@@ -1,4 +1,7 @@
 {
+  "htmlLang": {
+    "message": "en"
+  },
   "extensionName": {
     "message": "DopaTube – One-click YouTube playback speed"
   },

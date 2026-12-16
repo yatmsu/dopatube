@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "id"
+  },
+  "extensionName": {
+    "message": "DopaTube – Ubah kecepatan putar YouTube sekali klik"
+  },
+  "extensionDescription": {
+    "message": "Ganti kecepatan putar favorit di YouTube lewat tombol di header. Atur siklus kecepatan dan aksi klik logo sesuai keinginan."
+  },
+  "intro": {
+    "message": "Ubah kecepatan pemutaran YouTube dengan sekali klik."
+  },
+  "usageTitle": {
+    "message": "Cara menggunakan"
+  },
+  "usageHelp": {
+    "message": "Klik tombol angka di antara logo YouTube dan kotak pencarian."
+  },
+  "loadingCycle": {
+    "message": "Memuat pengaturan…"
+  },
+  "speedPersistence": {
+    "message": "Angka menunjukkan kecepatan pemutaran. Kecepatan tetap terjaga saat berpindah video dan kembali ke 1.0× saat halaman dimuat ulang."
+  },
+  "settingsHelp": {
+    "message": "Di pengaturan, pilih 2–5 kecepatan dengan kelipatan 0.05×. Mengklik logo DopaTube (“ド”) dapat beralih ke kecepatan berikutnya, mengatur ulang ke 1.0×, atau tidak melakukan apa pun."
+  },
+  "nativeHelp": {
+    "message": "Kontrol kecepatan bawaan YouTube juga tetap berfungsi. Tombol akan menampilkan kecepatan yang Anda pilih."
+  },
+  "openSettings": {
+    "message": "Buka pengaturan"
+  },
+  "openYouTube": {
+    "message": "Buka YouTube"
+  },
+  "privacySummary": {
+    "message": "Tidak ada informasi pribadi atau riwayat tontonan yang dikumpulkan maupun dikirim ke server eksternal."
+  },
+  "unofficial": {
+    "message": "Bukan produk resmi YouTube atau Google."
+  },
+  "versionLabel": {
+    "message": "Versi"
+  },
+  "optionsTitle": {
+    "message": "Pengaturan — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Pengaturan"
+  },
+  "speedsTitle": {
+    "message": "Siklus kecepatan pemutaran"
+  },
+  "speedsHelp": {
+    "message": "Pilih 2–5 kecepatan dari 0.25× hingga 4.0× dengan kelipatan 0.05×. Kecepatan berganti dari atas ke bawah lalu kembali ke entri pertama."
+  },
+  "addSpeed": {
+    "message": "Tambah kecepatan"
+  },
+  "logoTitle": {
+    "message": "Saat mengklik logo “ド”"
+  },
+  "actionCycle": {
+    "message": "Kecepatan berikutnya (default)"
+  },
+  "actionReset": {
+    "message": "Atur ulang ke 1.0×"
+  },
+  "actionNone": {
+    "message": "Tidak melakukan apa pun"
+  },
+  "numberHelp": {
+    "message": "Mengklik angka selalu beralih ke kecepatan berikutnya."
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "restoreDefaults": {
+    "message": "Pulihkan default"
+  },
+  "loadingSettings": {
+    "message": "Memuat pengaturan…"
+  },
+  "settingsFooter": {
+    "message": "Preferensi disimpan di perangkat ini dan diterapkan ke tab YouTube yang terbuka. Menyimpan tidak mengubah kecepatan pemutaran saat ini."
+  },
+  "errorSpeedCount": {
+    "message": "Pilih antara 2 hingga 5 kecepatan pemutaran."
+  },
+  "errorSpeedRange": {
+    "message": "Masukkan kecepatan pemutaran antara 0.25× hingga 4.0×."
+  },
+  "errorSpeedStep": {
+    "message": "Masukkan kecepatan pemutaran dalam kelipatan 0.05×."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Setiap kecepatan pemutaran harus unik."
+  },
+  "errorLogoAction": {
+    "message": "Pilih tindakan untuk logo “ド”."
+  },
+  "errorOpenSettings": {
+    "message": "Tidak dapat membuka pengaturan. Tutup lalu buka kembali popup."
+  },
+  "errorLoadCycle": {
+    "message": "Tidak dapat memuat pengaturan."
+  },
+  "speedEntry": {
+    "message": "Kecepatan $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Hapus kecepatan $1"
+  },
+  "cyclePreview": {
+    "message": "Siklus: $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Ada perubahan yang belum disimpan."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "defaultsSaved": {
+    "message": "Pengaturan default dipulihkan dan disimpan."
+  },
+  "settingsSaved": {
+    "message": "Tersimpan. Preferensi juga diterapkan ke tab YouTube yang terbuka."
+  },
+  "errorSaveSettings": {
+    "message": "Tidak dapat menyimpan pengaturan. Silakan coba lagi."
+  },
+  "errorLoadSettings": {
+    "message": "Tidak dapat memuat pengaturan. Muat ulang halaman ini."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: Kecepatan putar $1× (klik untuk $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: Klik untuk $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: Klik untuk atur ulang ke 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: Tidak ada aksi klik"
+  }
+}

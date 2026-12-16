@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "fr"
+  },
+  "extensionName": {
+    "message": "DopaTube – Vitesse de lecture YouTube en un clic"
+  },
+  "extensionDescription": {
+    "message": "Changez de vitesse de lecture YouTube depuis un bouton dans l’en-tête. Personnalisez votre cycle de vitesses et le logo."
+  },
+  "intro": {
+    "message": "Modifiez la vitesse de lecture YouTube en un clic."
+  },
+  "usageTitle": {
+    "message": "Mode d’emploi"
+  },
+  "usageHelp": {
+    "message": "Cliquez sur le bouton chiffré entre le logo YouTube et la barre de recherche."
+  },
+  "loadingCycle": {
+    "message": "Chargement des paramètres…"
+  },
+  "speedPersistence": {
+    "message": "Le chiffre indique la vitesse de lecture. Elle est conservée en changeant de vidéo et revient à 1.0× au rechargement de la page."
+  },
+  "settingsHelp": {
+    "message": "Dans les paramètres, choisissez 2 à 5 vitesses par paliers de 0.05×. Un clic sur le logo DopaTube («ド») peut passer à la vitesse suivante, réinitialiser à 1.0× ou ne rien faire."
+  },
+  "nativeHelp": {
+    "message": "Les commandes de vitesse intégrées à YouTube fonctionnent également. Le bouton reflète la vitesse choisie."
+  },
+  "openSettings": {
+    "message": "Ouvrir les paramètres"
+  },
+  "openYouTube": {
+    "message": "Ouvrir YouTube"
+  },
+  "privacySummary": {
+    "message": "Aucune donnée personnelle ni aucun historique de visionnage n’est collecté ou envoyé vers des serveurs externes."
+  },
+  "unofficial": {
+    "message": "Produit non officiel, non affilié à YouTube ou à Google."
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "optionsTitle": {
+    "message": "Paramètres — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Paramètres"
+  },
+  "speedsTitle": {
+    "message": "Cycle des vitesses de lecture"
+  },
+  "speedsHelp": {
+    "message": "Choisissez de 2 à 5 vitesses entre 0.25× et 4.0× par paliers de 0.05×. Les vitesses défilent de haut en bas puis reviennent à la première."
+  },
+  "addSpeed": {
+    "message": "Ajouter une vitesse"
+  },
+  "logoTitle": {
+    "message": "Au clic sur le logo «ド»"
+  },
+  "actionCycle": {
+    "message": "Vitesse suivante (par défaut)"
+  },
+  "actionReset": {
+    "message": "Réinitialiser à 1.0×"
+  },
+  "actionNone": {
+    "message": "Ne rien faire"
+  },
+  "numberHelp": {
+    "message": "Cliquer sur le chiffre passe toujours à la vitesse suivante."
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "restoreDefaults": {
+    "message": "Rétablir les valeurs par défaut"
+  },
+  "loadingSettings": {
+    "message": "Chargement des paramètres…"
+  },
+  "settingsFooter": {
+    "message": "Les préférences sont enregistrées sur cet appareil et appliquées aux onglets YouTube ouverts. L’enregistrement ne modifie pas la vitesse de lecture en cours."
+  },
+  "errorSpeedCount": {
+    "message": "Choisissez entre 2 et 5 vitesses de lecture."
+  },
+  "errorSpeedRange": {
+    "message": "Saisissez des vitesses entre 0.25× et 4.0×."
+  },
+  "errorSpeedStep": {
+    "message": "Saisissez des vitesses par paliers de 0.05×."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Chaque vitesse de lecture doit être unique."
+  },
+  "errorLogoAction": {
+    "message": "Choisissez une action pour le logo «ド»."
+  },
+  "errorOpenSettings": {
+    "message": "Impossible d’ouvrir les paramètres. Fermez puis rouvrez la fenêtre contextuelle."
+  },
+  "errorLoadCycle": {
+    "message": "Impossible de charger les paramètres."
+  },
+  "speedEntry": {
+    "message": "Vitesse $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Supprimer la vitesse $1"
+  },
+  "cyclePreview": {
+    "message": "Cycle : $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Vous avez des modifications non enregistrées."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "defaultsSaved": {
+    "message": "Valeurs par défaut rétablies et enregistrées."
+  },
+  "settingsSaved": {
+    "message": "Enregistré. Les préférences s’appliquent aussi aux onglets YouTube ouverts."
+  },
+  "errorSaveSettings": {
+    "message": "Impossible d’enregistrer les paramètres. Veuillez réessayer."
+  },
+  "errorLoadSettings": {
+    "message": "Impossible de charger les paramètres. Rechargez cette page."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube : Vitesse de lecture $1× (clic pour $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube : Cliquer pour $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube : Cliquer pour réinitialiser à 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube : Aucune action au clic"
+  }
+}

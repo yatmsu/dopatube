@@ -1,0 +1,152 @@
+{
+  "htmlLang": {
+    "message": "de"
+  },
+  "extensionName": {
+    "message": "DopaTube – YouTube-Wiedergabegeschwindigkeit mit einem Klick"
+  },
+  "extensionDescription": {
+    "message": "Wechsle deine bevorzugte YouTube-Geschwindigkeit per Klick im Header. Passe Geschwindigkeitszyklus und Logo-Aktion frei an."
+  },
+  "intro": {
+    "message": "YouTube-Wiedergabegeschwindigkeit mit einem Klick ändern."
+  },
+  "usageTitle": {
+    "message": "Verwendung"
+  },
+  "usageHelp": {
+    "message": "Klicke auf die Schaltfläche mit der Zahl zwischen dem YouTube-Logo und dem Suchfeld."
+  },
+  "loadingCycle": {
+    "message": "Einstellungen werden geladen…"
+  },
+  "speedPersistence": {
+    "message": "Die Zahl zeigt die Wiedergabegeschwindigkeit. Sie bleibt beim Videowechsel erhalten und wird beim Neuladen auf 1.0× zurückgesetzt."
+  },
+  "settingsHelp": {
+    "message": "Wähle in den Einstellungen 2–5 Geschwindigkeiten in 0.05×-Schritten. Ein Klick auf das DopaTube-Logo („ド“) schaltet weiter, setzt auf 1.0× zurück oder tut nichts."
+  },
+  "nativeHelp": {
+    "message": "Die integrierte Geschwindigkeitssteuerung von YouTube funktioniert weiterhin. Die Schaltfläche zeigt das gewählte Tempo an."
+  },
+  "openSettings": {
+    "message": "Einstellungen öffnen"
+  },
+  "openYouTube": {
+    "message": "YouTube öffnen"
+  },
+  "privacySummary": {
+    "message": "Es werden keine personenbezogenen Daten oder Wiedergabeverläufe erhoben oder an externe Server gesendet."
+  },
+  "unofficial": {
+    "message": "Kein offizielles Produkt von YouTube oder Google."
+  },
+  "versionLabel": {
+    "message": "Version"
+  },
+  "optionsTitle": {
+    "message": "Einstellungen — DopaTube"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "speedsTitle": {
+    "message": "Geschwindigkeitszyklus"
+  },
+  "speedsHelp": {
+    "message": "Wähle 2–5 Geschwindigkeiten von 0.25× bis 4.0× in 0.05×-Schritten. Die Liste wird von oben nach unten durchlaufen und beginnt dann wieder beim ersten Wert."
+  },
+  "addSpeed": {
+    "message": "Geschwindigkeit hinzufügen"
+  },
+  "logoTitle": {
+    "message": "Beim Klick auf das Logo „ド“"
+  },
+  "actionCycle": {
+    "message": "Nächste Geschwindigkeit (Standard)"
+  },
+  "actionReset": {
+    "message": "Auf 1.0× zurücksetzen"
+  },
+  "actionNone": {
+    "message": "Nichts tun"
+  },
+  "numberHelp": {
+    "message": "Ein Klick auf die Zahl wechselt immer zur nächsten Geschwindigkeit."
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "restoreDefaults": {
+    "message": "Standard wiederherstellen"
+  },
+  "loadingSettings": {
+    "message": "Einstellungen werden geladen…"
+  },
+  "settingsFooter": {
+    "message": "Die Einstellungen werden lokal auf diesem Gerät gespeichert und auf geöffnete YouTube-Tabs angewendet. Das Speichern ändert die aktuelle Wiedergabegeschwindigkeit nicht."
+  },
+  "errorSpeedCount": {
+    "message": "Bitte wähle zwischen 2 und 5 Wiedergabegeschwindigkeiten."
+  },
+  "errorSpeedRange": {
+    "message": "Gib Geschwindigkeiten zwischen 0.25× und 4.0× ein."
+  },
+  "errorSpeedStep": {
+    "message": "Gib Geschwindigkeiten in 0.05×-Schritten ein."
+  },
+  "errorSpeedDuplicate": {
+    "message": "Jede Wiedergabegeschwindigkeit darf nur einmal vorkommen."
+  },
+  "errorLogoAction": {
+    "message": "Wähle eine Aktion für das Logo „ド“."
+  },
+  "errorOpenSettings": {
+    "message": "Einstellungen konnten nicht geöffnet werden. Schließe das Popup und öffne es erneut."
+  },
+  "errorLoadCycle": {
+    "message": "Einstellungen konnten nicht geladen werden."
+  },
+  "speedEntry": {
+    "message": "Tempo $1"
+  },
+  "removeSpeedLabel": {
+    "message": "Tempo $1 entfernen"
+  },
+  "cyclePreview": {
+    "message": "Zyklus: $1 ×"
+  },
+  "unsavedChanges": {
+    "message": "Du hast ungespeicherte Änderungen."
+  },
+  "speedUnit": {
+    "message": "×"
+  },
+  "remove": {
+    "message": "Entfernen"
+  },
+  "defaultsSaved": {
+    "message": "Standardwerte wiederhergestellt und gespeichert."
+  },
+  "settingsSaved": {
+    "message": "Gespeichert. Einstellungen gelten auch für geöffnete YouTube-Tabs."
+  },
+  "errorSaveSettings": {
+    "message": "Einstellungen konnten nicht gespeichert werden. Bitte erneut versuchen."
+  },
+  "errorLoadSettings": {
+    "message": "Einstellungen konnten nicht geladen werden. Bitte lade diese Seite neu."
+  },
+  "speedButtonTitle": {
+    "message": "DopaTube: Wiedergabegeschwindigkeit $1× (Klick für $2×)"
+  },
+  "logoCycleTitle": {
+    "message": "DopaTube: Klicken für $1×"
+  },
+  "logoResetTitle": {
+    "message": "DopaTube: Klicken zum Zurücksetzen auf 1.0×"
+  },
+  "logoNoneTitle": {
+    "message": "DopaTube: Keine Klick-Aktion"
+  }
+}
